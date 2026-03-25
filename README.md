@@ -2,8 +2,14 @@
 
 ## Overview
 This is a Java-based Database Management System that allows users to manage products, orders, customers, payments and suppliers through a graphical interface.
-This project was created on 2024/09/25 as a personal project
 
+## Project Timeline
+- Developed: September 2024 – October 2024  
+
+## Updates
+- Refactored and prepared for portfolio use in 2026  
+
+---
 ## Technologies Used
 - Java
 - MySQL
@@ -29,12 +35,16 @@ The system includes the following tables:
 
 (Relationships and constraints are implemented to ensure data integrity.)
 
+---
 ## How to Run
 1. Install MySQL and create a database
 2. Run the SQL scripts in the `database/` folder
 3. Update database credentials in the Java code. This is found in the file called 'DB_Connection.java'. Replace the username, password and localhost with your information.
 4. Run the application
 
+<img width="859" height="171" alt="image" src="https://github.com/user-attachments/assets/4b491e55-d4e0-423b-8f36-950c6fa5124e" />
+
+---
 ## What I Learned
 - Designing and normalizing relational databases
 - Connecting Java applications to databases using JDBC
